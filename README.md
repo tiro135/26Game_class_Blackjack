@@ -7,7 +7,7 @@
 
 ## 실행 방법
 패키지를 다운 받으신 후, 터미널에서 다음 명령어를 실행하시면 됩니다.(파일 위치 설정 필요)
-'python3 Blackjack-main/main.py'
+'python3 Blackjack/main.py'
 
 ---
 
